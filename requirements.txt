@@ -1,0 +1,5 @@
+nltk
+corpus
+pandas 
+numpy 
+matplotlib
